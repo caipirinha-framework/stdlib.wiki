@@ -56,3 +56,22 @@ The data type is picked up based on the Hibernate field type. The supported type
  * **enum** - encoded as case-sensitive enum value
  * **timecode** - encoded as SMPTE timecode with @timebase at the end `hh:mm:ss:ff@nom[:denom]` (e.g. `01:00:00:04@25` for 1 hour and 24 frames at 25 FPS)
  * **sample count** - encoded as `samples@timebase` (e.g. `1920@48000` for 1920 samples at 48kHz)
+
+### Example Query
+
+Consider an entity model describing blog posts for the following example query:
+
+```
+_offset=0
+_limit=250
+_order=datePosted DESC
+_order=id ASC
+author.first_name=_f_neq_Alice
+datePosted=_f_range_2014-01-01..2014-02-01
+deleted=false
+postType=PUBLIC
+text=_f_contains_java
+text=_f_contains_python
+```
+
+The above query will search for the first 250 posts (in descending date posted order, then id order for posts with identical post dates) that match the following query (described in pseudo-SQL/HQL): `(postType = PostType.PUBLIC AND deleted = false AND datePosted BETWEEN 2014-01-01T00:00:00Z AND 2014-02-01T00:00:00Z AND author.first_name != 'Alice' AND (text CONTAINS java OR text CONTAINS python))`. The generated Hibernate Criteria will automatically join to the `author` entity.
