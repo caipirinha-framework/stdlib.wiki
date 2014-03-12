@@ -40,11 +40,11 @@ There are 2 special values for a field:
 
 ### Applying Operators
 Advanced operators are supported to simplify field constraints by providing a prefix to the value:
- * **equals**: prefix `_f_eq_`, also by specifying no prefix, since it is the default function (e.g. `_f_eq_PUBLIC`)
- * **not equals**: prefix `_f_neq_` (e.g. `_f_neq_PRIVATE`)
- * **starts with**: prefix `_f_starts_` (only possible on string fields) (e.g. `_f_starts_four score and seven years ago`)
- * **contains**: prefix `_f_contains_` (only possible on string fields, uses SQL LIKE so this is a very slow operation) (e.g. `_f_contains_java`)
- * **range**: prefix `_f_range_` with the value expressed as MIN..MAX (e.g. `_f_range_1..100`, `_f_range_alpha..omega`)
+ * **equals**: prefix `_f_eq_`, also by specifying no prefix, since it is the default function (e.g. `visibility=_f_eq_PUBLIC`)
+ * **not equals**: prefix `_f_neq_` (e.g. `visibility=_f_neq_PRIVATE`)
+ * **starts with**: prefix `_f_starts_` (only possible on string fields) (e.g. `text=_f_starts_four score and seven years ago`)
+ * **contains**: prefix `_f_contains_` (only possible on string fields, uses SQL LIKE so this is a very slow operation) (e.g. `text=_f_contains_java`)
+ * **range**: prefix `_f_range_` with the value expressed as MIN..MAX (e.g. `quantity=_f_range_1..100`, `id=_f_range_alpha..omega`)
 
 ### Data Types
 The data type is picked up based on the Hibernate field type. The supported types are:
