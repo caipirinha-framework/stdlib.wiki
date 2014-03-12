@@ -6,9 +6,9 @@ The Map of parameters is parsed as follows:
 
 ## Control Parameters
 The query string is parsed for the following parameters:
- * _offset - this form parameter is used to specify the start result in the result set
- * _limit - this form parameter is used to specify the maximum result set size
- * _order - this form parameter is used to order the result set. It can be repeated to order by a number of fields.
+ * `_offset` - this form parameter is used to specify the start result in the result set
+ * `_limit` - this form parameter is used to specify the maximum result set size
+ * `_order` - this form parameter is used to order the result set. It can be repeated to order by a number of fields.
 
 A typical example might be:
 
