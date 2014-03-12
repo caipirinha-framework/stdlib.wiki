@@ -74,4 +74,13 @@ text=_f_contains_java
 text=_f_contains_python
 ```
 
-The above query will search for the first 250 posts (in descending date posted order, then id order for posts with identical post dates) that match the following query (described in pseudo-SQL/HQL): `(postType = PostType.PUBLIC AND deleted = false AND datePosted BETWEEN 2014-01-01T00:00:00Z AND 2014-02-01T00:00:00Z AND author.first_name != 'Alice' AND (text CONTAINS java OR text CONTAINS python))`. The generated Hibernate Criteria will automatically join to the `author` entity.
+The above query will search for the first 250 posts (in descending date posted order, then id order for posts with identical post dates) that match the following query (described in pseudo-SQL/HQL):
+
+```
+postType = PostType.PUBLIC
+AND deleted = false
+AND datePosted BETWEEN 2014-01-01T00:00:00Z AND 2014-02-01T00:00:00Z
+AND author.first_name != 'Alice'
+AND (text CONTAINS java OR text CONTAINS python)
+```
+The generated Hibernate Criteria will automatically join to the `author` entity.
