@@ -84,3 +84,36 @@ AND author.first_name != 'Alice'
 AND (text CONTAINS java OR text CONTAINS python)
 ```
 The generated Hibernate Criteria will automatically join to the `author` entity.
+
+#  How to pass a query straight from an HTTP client call
+
+The following code sample shows the use of a JAX-RS implementation that passes the query parameters from a GET call as a WebQuery and then calls a marshaller to translate the results to the appropriate representation.
+
+```java
+public class PostRestServiceImpl implements PostRestService
+{
+	@Inject
+	SearchResultMarshaller marshaller;
+
+	@Inject
+	PostDao dao;
+
+	@Inject
+	ResultSetConstraintBuilderFactory constraintBuilder;
+
+
+	@Override
+	@Transactional(readOnly = true)
+	public SearchResults getAll(UriInfo info)
+	{
+		// Build the query
+		ResultSetConstraint constraint = constraintBuilder.build(info.getQueryParameters());
+
+		// Execute the query and retrieve the resulting rows as objects
+		ConstrainedResultSet<PostEntity> results = dao.findByUriQuery(constraint);
+
+		// Convert the results to the appropriate wire data-type
+		return marshaller.marshalPosts(results);
+	}
+}
+```
