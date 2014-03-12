@@ -8,4 +8,4 @@ This is an open sourced version of some internal libraries I developed. It compr
 
 # Getting Started
 
- * There is a guide to building an application at [Your First RESTful Application](Your-First-RESTful-Application.md), it shows how to build a simple JAX-RS and Guice application designed to run in a standard servlet container (Apache Tomcat recommended).
+ * There is a guide to building an application at [Your First RESTful Application](Your First RESTful Application), it shows how to build a simple JAX-RS and Guice application designed to run in a standard servlet container (Apache Tomcat recommended).
