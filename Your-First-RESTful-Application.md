@@ -83,7 +83,7 @@ src/main/webapp/WEB-INF/web.xml:
 
 ## Service configuration
 
-This ResteasyDispatcher will try to initialise your service once the webapp is loaded; if this initialisation fails then it will attempt to reinitialise every time the webapp receives an HTTP request. It loads configuration values from `service.properties` in the environment (in fact, the property file loading mechanism is a bit more complicated to simplify automated deployment with configuration management tools like Puppet). This property file can contain arbitrary config values which are bound into the Guice environment (using the guice `bindProperties` mechanism). A minimal example is shown below.
+This ResteasyDispatcher will try to initialise your service once the webapp is loaded; if this initialisation fails then it will attempt to reinitialise every time the webapp receives an HTTP request. It loads configuration values from `service.properties` in the environment (in fact, the property file loading mechanism is a bit more complicated to simplify automated deployment with configuration management tools like Puppet - full details can be found at [The Service Configuration page](Service Configuration)). This property file can contain arbitrary config values which are bound into the Guice environment (using the guice `bindProperties` mechanism). A minimal example is shown below.
 
 
 src/main/resources/service.properties
