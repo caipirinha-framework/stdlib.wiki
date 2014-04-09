@@ -1,4 +1,4 @@
-The following is a set of best-practises recommendations for building data-driven RESTful applications in the framework. 
+The following is a set of best-practises recommendations for building data-driven RESTful applications in the framework. It is designed to be read alongside the [Your First RESTful Application](Your First RESTful Application) guide.
 
 ## Database Entities and DAOs
 - Database entities as beans with annotations on private fields and auto-generated getters/setters, named with the suffix "Entity", for example `UserEntity`
