@@ -1,4 +1,4 @@
- - [Your First App](Your First RESTful Application)
- - [Best Practises](Best Practises for data driven REST Applications)
- - [Configuration](Service Configuration)
- - [WebQuery API](WebQuery API)
+ - [[Your First App|Your First RESTful Application]]
+ - [[Best Practises|Best Practises for data driven REST Applications]]
+ - [[Configuration|Service Configuration]]
+ - [[WebQuery API|WebQuery API]]
