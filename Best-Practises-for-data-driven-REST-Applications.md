@@ -1,4 +1,4 @@
-The following is a set of best-practises recommendations for building data-driven RESTful applications in the framework. It is designed to be read alongside the [Your First RESTful Application](Your First RESTful Application) guide.
+The following is a set of best-practises recommendations for building data-driven RESTful applications in the framework. It is designed to be read alongside the [[Your First RESTful Application]] guide.
 
 ## Database Entities and DAOs
 - Database entities as beans with annotations on private fields and auto-generated getters/setters, named with the suffix "Entity", for example `UserEntity`
@@ -11,7 +11,7 @@ The following is a set of best-practises recommendations for building data-drive
 	- Methods implemented with `@Transactional` to act as a last resort boundary for  starting a db transaction
 
 ## API Services
-See an example of a simple service as part of the [Your First RESTful Application](Your-First-RESTful-Application#rest-service) guide
+See an example of a simple service as part of the [[Your First RESTful Application|Your-First-RESTful-Application#rest-service]] guide
 - REST service to expose the data via API. `UserRestService` interface
 	- Resources structured as:
 		- `GET /user/{id}` - retrieve single user document (return 404 if not exist)
