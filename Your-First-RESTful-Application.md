@@ -135,6 +135,8 @@ public class MyServiceModule extends AbstractModule
 
 To set up additional services, simply pass them to the `RestResourceRegistry.register` call. The code expects that these classes being passed are JAX-RS interfaces. We are not binding an implementation of this service in the Module because we will use the Guice `@ImplementedBy` annotation on the interface (however we could certainly bind in this module with `bind(MyRestService.class).to(MyRestServiceImpl.class);`).
 
+## REST Service
+
 ```java
 @Path("/")
 @ImplementedBy(MyRestServiceImpl.class)
