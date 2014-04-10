@@ -44,7 +44,11 @@ Advanced operators are supported to simplify field constraints by providing a pr
  * **not equals**: prefix `_f_neq_` (e.g. `visibility=_f_neq_PRIVATE`)
  * **starts with**: prefix `_f_starts_` (only possible on string fields) (e.g. `text=_f_starts_four score and seven years ago`)
  * **contains**: prefix `_f_contains_` (only possible on string fields, uses SQL LIKE so this is a very slow operation) (e.g. `text=_f_contains_java`)
- * **range**: prefix `_f_range_` with the value expressed as MIN..MAX (e.g. `quantity=_f_range_1..100`, `id=_f_range_alpha..omega`)
+ * **range**: prefix `_f_range_`, with the value expressed as MIN..MAX (e.g. `quantity=_f_range_1..100`, `id=_f_range_alpha..omega`)
+ * **greater than**: prefix `_f_gt_`
+ * **greater than or equal to**: prefix `_f_ge_`
+ * **less than**: prefix `_f_lt_`
+ * **less than or equal to**: prefix `_f_le_`
 
 ### Data Types
 The data type is picked up based on the Hibernate field type. The supported types are:
