@@ -10,7 +10,7 @@ To build a project, first add the required modules as dependencies to your proje
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
 	...
 	<properties>
-		<stdlib.version>5.0.1</stdlib.version>
+		<stdlib.version>6.0.2</stdlib.version>
 	</properties>
 	...
 
