@@ -21,6 +21,17 @@ Tests should be annotated with ```@RunWith(GuiceUnit.class)```. Additional confi
 # Mocks
 It is possible to auto-bind mocks by adding the ```@Automock``` annotation to members of your JUnit test class. Mocks will not be automatically bound against any other bindings in your project, so your JUnit class will show clearly what bindings a given test depends on.
 
+```java
+@RunWith(GuiceUnit.class)
+public class MyTest {
+	@Automock
+	@Inject
+	SomeRestService remote;
+
+	// ...
+}
+```
+
 # Example Test Code
 The following example is taken from the guice-hibernate module.
 ```java
