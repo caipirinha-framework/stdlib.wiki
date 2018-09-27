@@ -3,3 +3,4 @@
  - [[Configuration|Service Configuration]]
  - [[WebQuery API|WebQuery API]]
  - [[Testing|Testing]]
+ - [[Compiling|Compiling under OpenJDK 10]]
