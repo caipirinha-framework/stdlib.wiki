@@ -9,4 +9,5 @@ This is the framework I use for building my applications, it comprises a few mod
 
 # Getting Started
 
- * There is a guide to building an application at [[Your First RESTful Application]], it shows how to build a simple JAX-RS and Guice application designed to run in a standard servlet container (Apache Tomcat recommended). After that you'll probably want to read the [[Best Practises for data driven REST Applications]]
+ * Documentation is available at https://stdlib.readthedocs.io/en/latest/index.html
+ * There is a (likely out-of-date) guide to building an application at [[Your First RESTful Application]], it shows how to build a simple JAX-RS and Guice application designed to run in a standard servlet container (Apache Tomcat recommended). After that you'll probably want to read the [[Best Practises for data driven REST Applications]]
