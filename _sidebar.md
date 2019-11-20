@@ -1,6 +1,5 @@
  - [[Your First App|Your First RESTful Application]]
  - [[Best Practises|Best Practises for data driven REST Applications]]
  - [[Configuration|Service Configuration]]
- - [[WebQuery API|WebQuery API]]
  - [[Testing|Testing]]
  - [[Compiling|Compiling under OpenJDK 10]]
